@@ -149,7 +149,7 @@ const LANGNAMES: Record<string, Record<InterfaceLangs, string>> = {
     "kal": {
         eng: "Greenlandic",
         nob: "grønlandsk",
-        sme: "ruonáeatnanlaš",
+        sme: "ruonáeatnangiella",
         fin: "grönlannin kieli",
         rus: "гренландский язык",
     },
